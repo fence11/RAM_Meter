@@ -1,0 +1,9 @@
+{
+  "name": "RAM_Meter",
+  "version_number": "1.1.0",
+  "website_url": "",
+  "description": "Console command memreport: estimates how much memory each mod in your load order uses",
+  "dependencies": [
+    "denikson-BepInExPack_Valheim-5.4.2360"
+  ]
+}
